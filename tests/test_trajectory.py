@@ -151,7 +151,7 @@ def test_canvas_escapes_html_sensitive_names(tmp_path: Path) -> None:
 @pytest.mark.parametrize("location", ["document", "entry", "single"])
 @pytest.mark.parametrize("key,bad", [
     ("frame", "ECI"), ("units", "kilometers"), ("time_units", "days"),
-    ("units", "metres"), ("units", "Meters"),
+    ("units", "meter"), ("units", "Meters"),
     ("frame", None), ("units", None), ("time_units", None),
 ])
 def test_json_rejects_conflicting_metadata(tmp_path: Path, location, key, bad) -> None:
